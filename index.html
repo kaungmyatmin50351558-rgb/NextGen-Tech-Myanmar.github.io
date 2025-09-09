@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="my" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Tech Myanmar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap');
+        body {
+            font-family: 'Padauk', sans-serif;
+            background-color: #f0f4f8; /* ပေါ့ပါးတဲ့ နောက်ခံ */
+            color: #1e293b; /* အပြာရင့်ရောင် စာသား */
+        }
+        /* ခေတ်မီတဲ့ လိုဂိုဒီဇိုင်းအတွက် စတိုင် */
+        .modern-logo {
+            width: 48px;
+            height: 48px;
+            transition: transform 0.3s ease-in-out;
+        }
+        .modern-logo:hover {
+            transform: scale(1.1);
+        }
+        /* လိုဂိုအတွက် flexbox container */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        /* Modal Overlay */
+        .modal-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        /* For modal scrolling on mobile */
+        .modal-content-scroll {
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body class="bg-blue-50 text-gray-800">
+
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/my_MM/sdk.js#xfbml=1&version=v18.0" nonce="..."></script>
+
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex items-center justify-between p-4 flex-wrap">
+            <a href="#" class="logo-container">
+                <div class="modern-logo bg-gradient-to-br from-blue-500 to-orange-500 rounded-full shadow-lg flex items-center justify-center text-white font-bold text-2xl">
+                    NG
+                </div>
+                <span class="text-2xl font-bold text-blue-900">NextGen Tech Myanmar</span>
+            </a>
+            <nav class="flex-grow text-center mt-4 md:mt-0">
+                <a href="#articles" class="text-blue-700 hover:text-orange-500 px-3 py-2 rounded-md font-medium transition-colors">ဆောင်းပါးများ</a>
+                <a href="#about" class="text-blue-700 hover:text-orange-500 px-3 py-2 rounded-md font-medium transition-colors">ကျွန်ုပ်တို့အကြောင်း</a>
+                <a href="#facebook-feed" class="text-blue-700 hover:text-orange-500 px-3 py-2 rounded-md font-medium transition-colors">Facebook Page</a>
+                <a href="#contact" class="text-blue-700 hover:text-orange-500 px-3 py-2 rounded-md font-medium transition-colors">ဆက်သွယ်ရန်</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-10">
+        
+        <section class="text-center py-20 px-4 bg-gradient-to-r from-blue-600 to-orange-500 rounded-2xl shadow-xl">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4">
+                Networking နည်းပညာ ဗဟုသုတများ မျှဝေခြင်း
+            </h1>
+            <p class="text-xl md:text-2xl text-blue-100 mb-8">
+                Network Engineers များ၊ IT ကျောင်းသားများနှင့် နည်းပညာကို စိတ်ဝင်စားသူများအတွက် ရည်ရွယ်သည်။
+            </p>
+            <a href="#articles" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-8 rounded-full shadow-lg transition-colors">
+                ဆောင်းပါးများ စတင်ဖတ်ရှုရန်
+            </a>
+        </section>
+
+        <section id="articles" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-blue-900">နောက်ဆုံး ဆောင်းပါးများ</h2>
+            <div id="articles-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                </div>
+        </section>
+
+        <section id="facebook-feed" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-blue-900">Facebook မှ နောက်ဆုံးရသတင်းများ</h2>
+            <div class="bg-white rounded-2xl shadow-xl p-8 max-w-lg mx-auto flex justify-center">
+                <div class="fb-page" 
+                    data-href="https://www.facebook.com/profile.php?id=61579897154489" 
+                    data-tabs="timeline" 
+                    data-width="500" 
+                    data-small-header="true" 
+                    data-adapt-container-width="true" 
+                    data-hide-cover="false" 
+                    data-show-facepile="true">
+                    <blockquote cite="https://www.facebook.com/profile.php?id=61579897154489" class="fb-xfbml-parse-ignore">
+                        <a href="https://www.facebook.com/profile.php?id=61579897154489">NextGen Tech Myanmar</a>
+                    </blockquote>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 mt-4">
+                သင့် Facebook Page ရဲ့ URL ကို "data-href" မှာ ပြောင်းလဲပေးနိုင်ပါတယ်။
+            </p>
+        </section>
+
+        <section id="about" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-blue-900">ကျွန်ုပ်တို့အကြောင်း</h2>
+            <div class="bg-white rounded-2xl shadow-xl p-8 max-w-3xl mx-auto">
+                <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                    NextGen Tech Myanmar ကို မြန်မာ့နည်းပညာလောက ဖွံ့ဖြိုးတိုးတက်စေဖို့ ရည်ရွယ်ပြီး တည်ထောင်ခဲ့ပါတယ်။ ကျွန်ုပ်တို့ရဲ့ ရည်မှန်းချက်က Network Engineers များ၊ IT ကျောင်းသားများနဲ့ နည်းပညာကို စိတ်ဝင်စားသူများအားလုံးအတွက် လက်တွေ့ကျပြီး အသုံးဝင်တဲ့ ဗဟုသုတများကို မျှဝေပေးဖို့ပဲ ဖြစ်ပါတယ်။
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    ကျွန်ုပ်တို့ရဲ့ ဆောင်းပါးများဟာ Networking နည်းပညာ၊ စနစ်တည်ဆောက်မှုများ၊ cybersecurity နဲ့ အခြားသော ခေတ်မီနည်းပညာများ အကြောင်းကို အဓိကထားပြီး ရေးသားထားပါတယ်။
+                </p>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-blue-900">ဆက်သွယ်ရန်</h2>
+            <div class="bg-white rounded-2xl shadow-xl p-8 max-w-lg mx-auto">
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">အမည်</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full bg-gray-100 border border-gray-300 rounded-md shadow-sm p-3 text-gray-800 placeholder-gray-500 focus:ring-orange-500 focus:border-orange-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">အီးမေးလ်</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full bg-gray-100 border border-gray-300 rounded-md shadow-sm p-3 text-gray-800 placeholder-gray-500 focus:ring-orange-500 focus:border-orange-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">မက်ဆေ့ချ်</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full bg-gray-100 border border-gray-300 rounded-md shadow-sm p-3 text-gray-800 placeholder-gray-500 focus:ring-orange-500 focus:border-orange-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-md shadow-lg transition-colors">
+                        ပေးပို့ရန်
+                    </button>
+                </form>
+                
+                <div class="mt-8 text-center">
+                    <h3 class="text-xl font-bold text-blue-900 mb-4">Social Media မှတဆင့် ဆက်သွယ်ရန်</h3>
+                    <div class="flex justify-center space-x-6">
+                        <a href="https://www.facebook.com/your-facebook-profile" target="_blank" class="text-blue-600 hover:text-blue-700 transform hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-2c-1.032 0-1.25.518-1.25 1.296v1.948h3l-.396 3h-2.604v8h-3v-8h-2v-3h2v-2.19c0-2.148 1.178-3.31 3.523-3.31h3.477v3z" />
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/your-twitter-profile" target="_blank" class="text-blue-400 hover:text-blue-500 transform hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.582 0-6.495 2.915-6.495 6.494 0 .509.058 1.002.167 1.481-5.397-.27-10.198-2.859-13.401-6.791-.564.978-.888 2.102-.888 3.309 0 2.251 1.144 4.246 2.872 5.419-.672-.021-1.303-.208-1.854-.516v.079c0 3.167 2.259 5.818 5.267 6.402-.552.15-.1.8.8-.403 0 .141.03.278.087.409-.329.83-.284 1.543-.889 2.217-.65 0-1.272.29-1.821.79-1.233-.518-2.181-1.745-2.181-3.153 0-.05.002-.099.004-.148.069.601.332 1.168.752 1.691-1.353-.306-2.545-1.125-3.493-2.203.22.493.41 1.01.608 1.554.215.584.445 1.15.706 1.688.243.513.494 1.026.757 1.517.291.547.604 1.082.932 1.602.327.525.688 1.025 1.08 1.488.423.493.882.97 1.378 1.411 1.34 1.196 3.061 2.031 5.061 2.378 2.529.429 5.176-.554 7.29-2.527.697-.68 1.307-1.42 1.83-2.217 1.038-1.583 1.884-3.333 2.502-5.235 1.34-4.225.297-8.835-2.906-11.85z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/your-linkedin-profile" target="_blank" class="text-blue-600 hover:text-blue-700 transform hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.8-1.75-1.777s.784-1.777 1.75-1.777 1.75.8 1.75 1.777-.784 1.777-1.75 1.777zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div id="statusMessage" class="mt-4 text-center hidden"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-blue-900 p-6 text-center text-blue-100">
+        &copy; 2025 NextGen Tech Myanmar. All rights reserved.
+    </footer>
+
+    <div id="article-modal" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center p-4 z-[1000]">
+        <div class="bg-white rounded-2xl shadow-xl p-8 max-w-3xl w-full relative modal-content-scroll">
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <h3 id="modal-title" class="text-3xl font-bold text-blue-900 mb-4"></h3>
+            <p id="modal-content" class="text-gray-700 leading-relaxed whitespace-pre-wrap"></p>
+        </div>
+    </div>
+
+
+    <script>
+        // ဆောင်းပါးများအတွက် အချက်အလက် (ဒီမှာ ဆောင်းပါးတွေကို လိုသလို ထည့်နိုင်၊ ဖျက်နိုင်ပါတယ်)
+        const articles = [
+            {
+                tag: 'Cisco',
+                title: 'Cisco IOS ပေါ်တွင် VLAN များ တည်ဆောက်နည်း',
+                description: 'VLAN (Virtual LAN) များသည် network traffic ကို logic အလိုက် ခွဲခြားရန်အတွက် မရှိမဖြစ်လိုအပ်သည်။ ဒီဆောင်းပါးမှာ Cisco switch များပေါ်မှာ VLAN များ ဖန်တီးပုံ၊ Port များကို VLAN ထဲသို့ ထည့်သွင်းပုံနှင့် trunk port များကို သတ်မှတ်ပုံတို့ကို အဆင့်ဆင့် လေ့လာနိုင်မည်။',
+                content: `VLAN (Virtual LAN) များသည် layer 2 တွင် network traffic ကို logic အလိုက် ခွဲခြားရန်အတွက် မရှိမဖြစ်လိုအပ်သည်။ VLAN များသည် Broadcast domain အရွယ်အစားကို လျှော့ချပေးပြီး network performance နှင့် security ကို မြှင့်တင်ပေးသည်။
+                
+Cisco IOS ပေါ်တွင် VLAN တည်ဆောက်ရန် အဆင့်များမှာ အောက်ပါအတိုင်း ဖြစ်သည်။
+
+**အဆင့် (၁) - VLAN များ ဖန်တီးခြင်း**
+Global Configuration mode မှ VLAN အသစ်ဖန်တီးပါ။
+\`\`\`
+configure terminal
+vlan 10
+name SALES
+vlan 20
+name HR
+end
+\`\`\`
+
+**အဆင့် (၂) - Access Port များကို VLAN ထဲသို့ ထည့်သွင်းခြင်း**
+Interface Configuration mode မှ သက်ဆိုင်ရာ port ကို သက်ဆိုင်ရာ VLAN ထဲသို့ ထည့်သွင်းပါ။
+\`\`\`
+configure terminal
+interface FastEthernet0/1
+switchport mode access
+switchport access vlan 10
+end
+\`\`\`
+
+**အဆင့် (၃) - Trunk Port များကို သတ်မှတ်ခြင်း**
+Trunk port များသည် VLAN တစ်ခုထက်ပို၍ သယ်ဆောင်နိုင်သော port များဖြစ်သည်။ Trunk port တွင် VLAN information များပါဝင်အောင် 802.1Q encapsulation protocol ကို အသုံးပြုရသည်။
+\`\`\`
+configure terminal
+interface GigabitEthernet0/1
+switchport mode trunk
+switchport trunk encapsulation dot1q
+end
+\`\`\`
+
+**အဆင့် (၄) - VLAN Configuration ကို စစ်ဆေးခြင်း**
+VLAN များ မှန်ကန်စွာ တည်ဆောက်ထားခြင်း ရှိမရှိ စစ်ဆေးရန် အောက်ပါ command ကို အသုံးပြုပါ။
+\`\`\`
+show vlan brief
+\`\`\`
+
+ဤအဆင့်များအတိုင်း လုပ်ဆောင်ခြင်းဖြင့် Cisco switch ပေါ်တွင် VLAN များကို အောင်မြင်စွာ တည်ဆောက်နိုင်မည်ဖြစ်သည်။`
+            },
+            {
+                tag: 'MikroTik',
+                title: 'MikroTik RouterOS ၏ Basic Configuration',
+                description: 'MikroTik Router တစ်လုံးကို စတင်အသုံးပြုရန်အတွက် အင်တာနက်ချိတ်ဆက်မှု၊ DHCP Server တည်ဆောက်မှု၊ NAT (Network Address Translation) သတ်မှတ်မှုနှင့် Wi-Fi လုံခြုံရေးတို့ကို ဤဆောင်းပါးတွင် ရှင်းလင်းစွာ ဖော်ပြထားသည်။',
+                content: `MikroTik RouterOS သည် network configuration များကို လုပ်ဆောင်ရန်အတွက် အစွမ်းထက်သည့် platform တစ်ခုဖြစ်သည်။ RouterOS ကို စတင်အသုံးပြုရန် အဓိက အဆင့်များမှာ အောက်ပါအတိုင်းဖြစ်သည်။
+
+**အဆင့် (၁) - Router ကို Reset ပြုလုပ်ခြင်း**
+အင်တာနက်နှင့် ချိတ်ဆက်ခြင်းမပြုမီ Router ကို factory default သို့ reset လုပ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။
+\`\`\`
+/system reset-configuration no-defaults=yes
+\`\`\`
+
+**အဆင့် (၂) - IP Address သတ်မှတ်ခြင်း**
+WAN interface (ဥပမာ: ether1) ကို အင်တာနက်ရရှိရန် IP address သတ်မှတ်ပါ။
+\`\`\`
+/ip address add address=192.168.1.2/24 interface=ether1
+/ip address add address=10.0.0.1/24 interface=bridge
+\`\`\`
+
+**အဆင့် (၃) - Default Gateway သတ်မှတ်ခြင်း**
+အင်တာနက်သို့ သွားလာနိုင်ရန် default route ကို သတ်မှတ်ပါ။
+\`\`\`
+/ip route add gateway=192.168.1.1
+\`\`\`
+
+**အဆင့် (၄) - NAT (Network Address Translation) သတ်မှတ်ခြင်း**
+LAN မှ အင်တာနက်သို့ ထွက်နိုင်ရန် NAT rule ရေးရမည်။
+\`\`\`
+/ip firewall nat add chain=srcnat action=masquerade out-interface=ether1
+\`\`\`
+
+**အဆင့် (၅) - DHCP Server တည်ဆောက်ခြင်း**
+LAN အတွင်းရှိ devices များကို IP address များ အလိုအလျောက် ရယူနိုင်ရန် DHCP server တည်ဆောက်ပါ။
+\`\`\`
+/ip dhcp-server setup
+\`\`\`
+ထို့နောက် DHCP server setup wizard ကို လိုက်နာပါ။
+
+ဤအဆင့်များအတိုင်း လုပ်ဆောင်ပြီးပါက MikroTik Router ကို အင်တာနက်နှင့် ချိတ်ဆက်နိုင်ပြီး network ကို စတင်အသုံးပြုနိုင်မည်ဖြစ်သည်။`
+            },
+            {
+                tag: 'Security',
+                title: 'DDoS Attack များမှ ကာကွယ်နည်း',
+                description: 'DDoS (Distributed Denial of Service) Attack သည် ဝန်ဆောင်မှုတစ်ခုကို အသုံးပြုနိုင်စွမ်းမရှိအောင် ပြုလုပ်ခြင်းဖြစ်သည်။ ဤဆောင်းပါးတွင် DDoS ကို ဘယ်လိုကာကွယ်နိုင်မလဲ၊ ကာကွယ်ရန် နည်းဗျူဟာများနှင့် tools များကို ရှင်းပြထားသည်။',
+                content: `DDoS (Distributed Denial of Service) Attack များသည် web server သို့မဟုတ် network resource များကို အသွားအလာ အများအပြားဖြင့် ပြည့်စေကာ၊ တကယ့်အသုံးပြုသူများအတွက် ဝန်ဆောင်မှုများကို အနှောင့်အယှက်ဖြစ်စေသော ဆိုက်ဘာတိုက်ခိုက်မှုတစ်မျိုး ဖြစ်သည်။ ဤဆောင်းပါးတွင် DDoS ကို ကာကွယ်ရန် အဓိက နည်းဗျူဟာများကို ဖော်ပြထားသည်။
+                
+**၁။ Rate Limiting:**
+IP တစ်ခုစီမှ သတ်မှတ်ထားသော အချိန်အတွင်း သတ်မှတ်ထားသော request အရေအတွက်ထက် ပိုမိုမပို့နိုင်အောင် ကန့်သတ်ခြင်းဖြင့် သေးငယ်သော DDoS Attack များကို ကာကွယ်နိုင်သည်။
+
+**၂။ CDN (Content Delivery Network) အသုံးပြုခြင်း:**
+Cloudflare ကဲ့သို့သော CDN ဝန်ဆောင်မှုများကို အသုံးပြုခြင်းဖြင့် network traffic များကို ဖြန့်ဝေပေးကာ attack traffic များကို စစ်ထုတ်နိုင်ပြီး DDoS ကို ကာကွယ်နိုင်သည်။
+
+**၃။ Firewall နှင့် IDS/IPS:**
+Firewall များသည် မလိုအပ်သော traffic များကို ပိတ်ဆို့ပေးနိုင်ပြီး IDS (Intrusion Detection System) နှင့် IPS (Intrusion Prevention System) တို့သည် suspicious traffic များကို detect လုပ်ကာ block လုပ်နိုင်သည်။
+
+**၄။ Network Hardening:**
+- Service မလိုအပ်သော port များကို ပိတ်ထားပါ။
+- အသုံးပြုခြင်းမရှိသော services များကို disable လုပ်ပါ။
+- Server နှင့် network devices များပေါ်တွင် latest security patches များကို အမြဲ update လုပ်ပါ။
+
+DDoS Attack များသည် အစွမ်းထက်သော်လည်း မှန်ကန်သော နည်းဗျူဟာများနှင့် tools များကို အသုံးပြုခြင်းဖြင့် ကာကွယ်နိုင်ပါသည်။`
+            },
+            {
+                tag: 'Cloud',
+                title: 'Cloud Computing အကြောင်း သိကောင်းစရာ',
+                description: 'Cloud Computing သည် အင်တာနက်မှတစ်ဆင့် server များ၊ storage များ၊ database များ၊ software များကို ဝန်ဆောင်မှုအဖြစ် ရယူအသုံးပြုခြင်းဖြစ်သည်။ IaaS, PaaS, SaaS စတဲ့ အမျိုးအစားတွေအကြောင်းကို ဤဆောင်းပါးမှာ အသေးစိတ် လေ့လာနိုင်မည်။',
+                content: `Cloud computing သည် လိုအပ်သလို အင်တာနက်မှတစ်ဆင့် computing service များကို ဖြန့်ဝေပေးသည့် နည်းပညာတစ်ခု ဖြစ်သည်။ သင့်အနေနဲ့ server တွေ၊ storage တွေ၊ networking တွေကို ကိုယ်တိုင် ဝယ်ယူတပ်ဆင်စရာမလိုဘဲ ငှားရမ်းအသုံးပြုနိုင်သောကြောင့် ကုန်ကျစရိတ်နှင့် လုပ်ဆောင်မှုများကို သက်သာစေပါသည်။
+                
+Cloud Computing ၏ အဓိက အမျိုးအစား (၃) မျိုးမှာ-
+
+**၁။ IaaS (Infrastructure as a Service)**
+IaaS သည် network, storage, server စသော အခြေခံ infrastructure များကို အင်တာနက်မှတစ်ဆင့် ဝန်ဆောင်မှုပေးခြင်းဖြစ်သည်။ Amazon EC2, Google Compute Engine တို့သည် IaaS ၏ ဥပမာများဖြစ်သည်။
+
+**၂။ PaaS (Platform as a Service)**
+PaaS သည် software application များကို တည်ဆောက်ရန်အတွက် platform တစ်ခုကို ဝန်ဆောင်မှုပေးခြင်း ဖြစ်သည်။ ၎င်းတွင် operating system, database, middleware စသည်တို့ ပါဝင်သည်။ Google App Engine, Heroku တို့သည် PaaS ၏ ဥပမာများဖြစ်သည်။
+
+**၃။ SaaS (Software as a Service)**
+SaaS သည် software application များကို အင်တာနက်မှတစ်ဆင့် တိုက်ရိုက်အသုံးပြုနိုင်အောင် ဝန်ဆောင်မှုပေးခြင်းဖြစ်သည်။ Gmail, Microsoft Office 365, Google Docs တို့သည် SaaS ၏ ဥပမာများ ဖြစ်သည်။
+
+Cloud Computing သည် စီးပွားရေးလုပ်ငန်းများအတွက် scalability, flexibility နှင့် cost-effectiveness တို့ကို ပေးစွမ်းနိုင်သောကြောင့် ခေတ်သစ်နည်းပညာလောကတွင် မရှိမဖြစ်လိုအပ်သည့် technology တစ်ခုဖြစ်သည်။`
+            },
+            {
+                tag: 'Programming',
+                title: 'Python အခြေခံ လေ့လာခြင်း',
+                description: 'Python သည် လေ့လာရလွယ်ကူပြီး စွမ်းဆောင်ရည်မြင့်မားသည့် programming language တစ်ခုဖြစ်သည်။ Network Automation နှင့် Data Science နယ်ပယ်များတွင် အထူးအသုံးဝင်သည်။ Python ၏ data types, loops, functions စသည့် အခြေခံသဘောတရားများကို ဤဆောင်းပါးတွင် ရှင်းပြထားသည်။',
+                content: `Python သည် အသုံးပြုရလွယ်ကူပြီး အစွမ်းထက်သော programming language တစ်ခုဖြစ်သည်။ Networking, Web Development, Data Science နှင့် Artificial Intelligence စသော နယ်ပယ်များတွင် တွင်ကျယ်စွာ အသုံးပြုကြသည်။
+                
+**၁။ Variables နှင့် Data Types**
+Python တွင် variable များကို သတ်မှတ်ရန် မလိုအပ်ပါ။ Variable ကို တန်ဖိုးပေးလိုက်သည်နှင့် data type ကို အလိုအလျောက် သတ်မှတ်ပေးသည်။
+- Number: \`x = 10\`
+- String: \`name = "John"\`
+- List: \`fruits = ["apple", "banana", "cherry"]\`
+- Dictionary: \`person = {"name": "John", "age": 30}\`
+
+**၂။ Conditional Statements (if, elif, else)**
+\`\`\`python
+age = 20
+if age >= 18:
+    print("You are an adult.")
+elif age >= 13:
+    print("You are a teenager.")
+else:
+    print("You are a child.")
+\`\`\`
+
+**၃။ Loops (for, while)**
+\`\`\`python
+# For loop
+for fruit in fruits:
+    print(fruit)
+
+# While loop
+count = 0
+while count < 5:
+    print(count)
+    count += 1
+\`\`\`
+
+**၄။ Functions**
+Function များသည် code များကို ပြန်လည်အသုံးပြုနိုင်ရန် ကူညီပေးသည်။
+\`\`\`python
+def greet(name):
+    return "Hello, " + name
+
+message = greet("Alice")
+print(message)
+\`\`\`
+
+ဤအခြေခံသဘောတရားများကို နားလည်ပြီးပါက Python ဖြင့် အလွယ်တကူ စတင်ရေးသားနိုင်မည်ဖြစ်သည်။`
+            },
+            {
+                tag: 'Hardware',
+                title: 'Networking Hardware အမျိုးအစားများ',
+                description: 'Networking device များဖြစ်သည့် Router, Switch, Hub, Firewall, Access Point နှင့် Network Interface Card (NIC) တို့၏ လုပ်ဆောင်ပုံနှင့် ၎င်းတို့၏ ကွဲပြားခြားနားမှုများကို ဤဆောင်းပါးတွင် နှိုင်းယှဉ်ဖော်ပြထားသည်။',
+                content: `Networking hardware များသည် ကွန်ပျူတာနှင့် devices များကို တစ်ခုနှင့်တစ်ခု ချိတ်ဆက်ရန်အတွက် မရှိမဖြစ်လိုအပ်ပါသည်။ အဓိကအသုံးပြုသော hardware အမျိုးအစားများမှာ အောက်ပါအတိုင်း ဖြစ်သည်။
+
+**၁။ Router**
+Router များသည် network တစ်ခုနှင့်တစ်ခုကို ချိတ်ဆက်ပေးပြီး network များအကြား data packet များကို forward လုပ်ပေးသည်။ Router များသည် IP address များကို အသုံးပြုကာ layer 3 တွင် အလုပ်လုပ်သည်။
+
+**၂။ Switch**
+Switch များသည် LAN (Local Area Network) တစ်ခုအတွင်းရှိ devices များကို ချိတ်ဆက်ပေးသည်။ Switch များသည် MAC address များကို အသုံးပြုပြီး data များကို သက်ဆိုင်ရာ device သို့သာ ပို့ပေးကာ collision domain ကို လျှော့ချပေးသည်။ Switch များသည် layer 2 တွင် အလုပ်လုပ်သည်။
+
+**၃။ Hub**
+Hub များသည် devices များကို ချိတ်ဆက်ပေးသော်လည်း ၎င်းသည် ရရှိသော data ကို ချိတ်ဆက်ထားသည့် devices အားလုံးသို့ ပြန်လည်ပို့ဆောင်ပေးသည်။ Hub များသည် collision domain ကို တိုးစေပြီး performance ကို နှေးစေသည်။ Hub များသည် layer 1 တွင် အလုပ်လုပ်သည်။
+
+**၄။ Firewall**
+Firewall များသည် network ကို ခွင့်မပြုထားသော traffic များမှ ကာကွယ်ပေးသည်။ Firewall များသည် network security အတွက် အရေးကြီးဆုံး device များထဲမှ တစ်ခုဖြစ်သည်။
+
+**၅။ Access Point**
+Access Point (AP) များသည် Wi-Fi network များကို ဖန်တီးပေးပြီး wireless devices များကို network သို့ ချိတ်ဆက်နိုင်ရန် ကူညီပေးသည်။
+
+**၆။ Network Interface Card (NIC)**
+NIC (သို့) network adapter သည် ကွန်ပျူတာကို network နှင့် ချိတ်ဆက်ရန် ခွင့်ပြုပေးသော hardware component ဖြစ်သည်။`
+            }
+        ];
+
+        // ဆောင်းပါးများကို render လုပ်ရန် function
+        function renderArticles() {
+            const container = document.getElementById('articles-container');
+            container.innerHTML = articles.map((article, index) => `
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer" data-index="${index}">
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <span class="bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full">${article.tag}</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-blue-900 mb-2">${article.title}</h3>
+                        <p class="text-gray-600 text-base mb-4">${article.description}</p>
+                        <a href="#" class="text-blue-600 hover:text-orange-500 font-bold transition-colors">
+                            ဖတ်ရှုရန် &rarr;
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Article modal logic
+        const articlesContainer = document.getElementById('articles-container');
+        const modal = document.getElementById('article-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        // Event listener for clicks on the articles container
+        articlesContainer.addEventListener('click', (event) => {
+            const articleCard = event.target.closest('[data-index]');
+            if (articleCard) {
+                const index = articleCard.dataset.index;
+                const article = articles[index];
+                
+                modalTitle.textContent = article.title;
+                modalContent.textContent = article.content;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden'; // Disable background scrolling
+            }
+        });
+
+        // Event listener to close the modal
+        closeModalBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+            document.body.style.overflow = ''; // Re-enable background scrolling
+        });
+
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        });
+
+
+        // page load လုပ်တာနဲ့ renderArticles function ကို ခေါ်ခြင်း
+        document.addEventListener('DOMContentLoaded', renderArticles);
+
+        // Contact Form Logic
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const form = event.target;
+            const name = form.name.value.trim();
+            const email = form.email.value.trim();
+            const message = form.message.value.trim();
+            const statusMessage = document.getElementById('statusMessage');
+
+            if (!name || !email || !message) {
+                statusMessage.textContent = 'ကျေးဇူးပြု၍ အချက်အလက်များ အပြည့်အစုံ ဖြည့်သွင်းပါ။';
+                statusMessage.className = 'mt-4 text-center text-red-500 font-bold block';
+                return;
+            }
+
+            statusMessage.textContent = 'ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါတယ်။';
+            statusMessage.className = 'mt-4 text-center text-green-500 font-bold block';
+            form.reset();
+        });
+    </script>
+</body>
+</html>
